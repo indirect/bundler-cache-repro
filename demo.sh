@@ -2,6 +2,9 @@
 set -euo pipefail
 set -x
 
+gem install bundler -v 4.0.9 --force
+
+rm -rf gem_home
 export GEM_HOME="$PWD/gem_home"
 
 echo "Set up our known state cache"
@@ -32,5 +35,3 @@ curl -sI https://beta.gem.coop/cooldown/versions | grep "etag"
 echo "Show that the gem version is present on the server"
 curl -s https://beta.gem.coop/cooldown/versions | grep "ruby-shell 3.6.20"
 
-echo "Show that Bundler cannot find the version because it did not write the new versions"
-bundle install
