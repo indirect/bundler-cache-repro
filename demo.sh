@@ -21,4 +21,10 @@ echo
 echo "Show that the new etag matches what the server is now providing"
 curl -sI https://beta.gem.coop/cooldown/versions | grep "etag"
 
+echo "Show that the gem version is present on the server"
+curl -s https://beta.gem.coop/cooldown/versions | grep "ruby-shell 3.6.20"
+
+echo "Show that Bundler cannot find the version because it did not write the new versions"
+bundle update --all
+
 echo ":((((("
