@@ -1,17 +1,17 @@
 GEM
   remote: https://beta.gem.coop/cooldown/
   specs:
-    ruby-shell (3.6.20)
+    ruby-shell (3.6.19)
 
 PLATFORMS
   arm64-darwin-23
   ruby
 
 DEPENDENCIES
-  ruby-shell (~> 3.6.20)
+  ruby-shell (= 3.6.19)
 
 CHECKSUMS
-  ruby-shell (3.6.20) sha256=b3e69d53f5e0195de0d47238f36fe330771f476df1d39dcbe4c082cc86618d4f
+  ruby-shell (3.6.19) sha256=ba3941d557f5a14ba82436939bed54a0a90cd22468eb2950a36673ec7d08e335
 
 BUNDLED WITH
   4.0.8
